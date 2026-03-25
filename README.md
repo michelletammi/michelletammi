@@ -18,7 +18,7 @@ I enjoy learning new technologies and turning ideas into real projects.
 - LinkedIn: www.linkedin.com/in/michelle-tammi
 - Email: michelle.tammi29@gmail.com
 
-⭐ Fun Facts:
+## ⭐ Fun Facts:
 - I have a cat and a dog
 - I dont like coffe, but i love tea
 - Hobbies: gym, piano, reading books
