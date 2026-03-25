@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Michelle 👋
 
-<!--
-**michelletammi/michelletammi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 About me
+I'm an aspiring web developer based in Sweden with an interest in building modern, user-friendly applications.
+I enjoy learning new technologies and turning ideas into real projects.
 
-Here are some ideas to get you started:
+## 🚧 Currently
+- Finishing my studies in web development
+- Working on personal projects to improve my skills 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+- Git & GitHub
+- HTML, CSS, JavaScript, Python
+- Databases & REST APIs
+- Basic experience with modern frameworks
+
+## 📫 Contact
+- LinkedIn: www.linkedin.com/in/michelle-tammi
+- Email: michelle.tammi29@gmail.com
+
+⭐ Fun Facts:
+- I have a cat and a dog
+- I dont like coffe, but i love tea
+- Hobbies: gym, piano, reading books
